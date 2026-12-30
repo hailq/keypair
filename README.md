@@ -21,3 +21,7 @@ Issues are public. Never post a private key, passphrase or license key.
 ## How Keypair handles your keys
 
 The [security page](https://getkeypair.app/security/) explains what Keypair reads, what it stores, when it goes online, and its limits.
+
+---
+
+© 2026 Hai Luong Quang. All rights reserved.
