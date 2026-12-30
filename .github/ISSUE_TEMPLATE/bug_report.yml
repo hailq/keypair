@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in Keypair isn't working as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Don't include private keys, passphrases or license keys. Check screenshots for file names, server names and email addresses you'd rather keep private.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected instead, and the exact text of any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce it
+      placeholder: |
+        1. Open Keypair
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: input
+    id: keypair-version
+    attributes:
+      label: Keypair version
+      description: Choose Keypair › About Keypair.
+      placeholder: 1.1.1
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Choose Apple menu › About This Mac.
+    validations:
+      required: true
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Mac type
+      options:
+        - Apple silicon
+        - Intel
+        - Not sure
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you post
+      options:
+        - label: I haven't included any private keys, passphrases or license keys.
+          required: true
