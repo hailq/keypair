@@ -10,11 +10,15 @@ December 29, 2026
 
 ## 1.1.0
 
+December 29, 2026
+
 - Get new versions from Keypair › Check for Updates…, or let Keypair check automatically.
 - Try every feature free for 14 days, then unlock Keypair with a one-time license. Licenses are checked on your Mac, without a network connection.
 - Moved a key? Import it from its new location, or use Find my keys, to relink the existing entry and keep its name, favorite, tags, and notes.
 
 ## 1.0.0
+
+December 29, 2026
 
 The first version, for macOS 14 and later.
 
